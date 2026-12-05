@@ -1,0 +1,10 @@
+{
+ "versions": [
+  {
+   "written_at": "2026-01-15T12:10:00Z",
+   "mode": "COMPLIANCE",
+   "retain_until": "2027-02-20T12:00:00Z",
+   "body_b64": "eyJlc3RhdGVfcm9vdCI6IjI5YjgyYjI1MzUyOTdhMmZkOTVmMzJlNTgwNDMwNjg5MGNmZTc0ZGM3ZTkxYjg2NjY4MjlhMTY5MWQ2NDMzOWQiLCJob3VyIjoiMjAyNi0wMS0xNVQxMVoiLCJwcmV2X2VzdGF0ZV9yb290IjoiMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMCIsInYiOiJhdWRpdC1yb290LnYxIn0="
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "v": "ledger-checkpoint.v1",
+ "stream": "ledger:demo-tenant",
+ "seq": 4,
+ "entry_hash": "b1c1aa7cfc02a9af8e0cce65a14198c21b78a1170f37a01fcb2dcf079ce45fed",
+ "hour": "2026-01-15T11Z",
+ "seal_hash": "8abc30a6dc90e31c6c6f56f17dee9be4657bfda47c8f66d8f28ad1988636a414",
+ "prev_seal_hash": "640297c2a4fb9be7968c41702174c05434a1f2f35316c24dbc5b926673aaf5c5",
+ "seal_path": [
+  [
+   "R",
+   "e79df94770ef2254f11521e6cf3a6be63013176e991261496d485b4624fe1a54"
+  ]
+ ]
+}
